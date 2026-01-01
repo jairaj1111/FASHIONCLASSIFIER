@@ -1,0 +1,95 @@
+# Fashion-MNIST Image Classifier  
+**CNN vs Feedforward Neural Network (PyTorch)**
+
+This project compares a **Feedforward Neural Network (FFN)** and a **Convolutional Neural Network (CNN)** on the **Fashion-MNIST** image classification dataset. The goal is to evaluate how architectural choices impact performance, training behavior, and interpretability on grayscale image data.
+
+Built using **PyTorch**, this project emphasizes both model performance and clear visualization of results.
+
+---
+
+## Overview
+
+- Dataset: Fashion-MNIST (28×28 grayscale images, 10 classes)
+- Framework: PyTorch
+- Models:
+  - Feedforward Neural Network (baseline)
+  - Convolutional Neural Network (CNN)
+- Evaluation:
+  - Accuracy comparison
+  - Training loss curves
+  - Confusion matrix
+  - Sample predictions
+  - Kernel and image transformation visualizations
+
+---
+
+## Models
+
+### Feedforward Neural Network (FFN)
+- Fully connected architecture
+- Serves as a baseline
+- Highlights limitations of dense models on image data
+
+### Convolutional Neural Network (CNN)
+- Convolutional layers capture spatial structure
+- Significantly improved classification performance
+- More robust to variations in clothing shape and texture
+
+---
+
+## Results & Visualizations
+
+Included visuals support model interpretation and comparison:
+
+- Training loss curves (`loss_curves.png`)
+- FFN confusion matrix (`ffn_confusion.png`)
+- Sample predictions from both models
+- CNN kernel visualizations
+- Image transformation grids
+
+These outputs help explain why CNNs outperform FFNs on image-based tasks.
+
+---
+
+## Repository Structure
+
+├── fashionmnist.py # Training and evaluation pipeline
+├── cnn.py # CNN architecture
+├── ffn.py # Feedforward NN architecture
+├── test_models.py # Model testing
+├── kernel_vis.py # Kernel visualization
+├── requirements.txt # Dependencies
+├── *.png # Visual outputs
+
+Dataset files are excluded and loaded programmatically.
+
+---
+
+## How to Run
+
+```bash
+git clone <repo-url>
+cd fashion-mnist-classifier
+pip install -r requirements.txt
+python fashionmnist.py
+
+
+Key Takeaways
+
+CNNs significantly outperform FFNs on image classification tasks
+
+Visual diagnostics are critical for understanding model behavior
+
+Kernel and feature visualizations provide insight into learned representations
+
+Clean structure and reproducibility are essential for ML projects
+
+Future Work
+
+Hyperparameter tuning and regularization
+
+Deeper CNN architectures
+
+Exporting models for live or browser-based inference
+
+Interactive demo (Streamlit or Hugging Face Spaces)
